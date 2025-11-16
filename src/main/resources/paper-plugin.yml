@@ -1,5 +1,5 @@
 name: FirstJoinPlugin
-version: '1.0.2'
+version: '1.1.0'
 main: com.mc1510ty.FirstJoinPlugin.Main
 description: プレイヤーがサーバーに初参加時に、サーバーログ/プレイヤー全員に通知を出します。
 authors: [1510ty]
