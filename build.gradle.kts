@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "com.mc1510ty"
-version = "1.1.0"
+version = "2.0.0"
 
 repositories {
     maven {
